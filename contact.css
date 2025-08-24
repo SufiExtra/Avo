@@ -1,0 +1,394 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    overflow-x: hidden;
+}
+.header {
+    background-color: #000;
+    padding: 20px 0;
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 15px;
+}
+
+.logo {
+    font-size: 24px;
+    font-weight: bold;
+    color: #fff;
+    text-decoration: none;
+}
+.logo span{
+    color: #f00;
+}
+
+.menu-icon {
+    display: none;
+    font-size: 24px;
+    cursor: pointer;
+    color: white;
+}
+
+.nav-menu {
+    display: flex;
+    list-style: none;
+}
+
+.nav-menu li {
+    margin-left: 30px;
+}
+
+.nav-menu a {
+    color: rgba(255, 255, 255, 0.5);
+    text-decoration: none;
+    font-size: 16px;
+    transition: color 0.3s ease;
+}
+
+.nav-menu a:hover,
+.nav-menu a.active {
+    color: #f00;
+}
+
+/* Hero CSS */
+.hero {
+    background: url('bg_2.jpg') no-repeat center center/cover;
+    height: 500px;
+    display: flex;
+    align-items: center;
+    justify-content: left;
+    padding-left: 250px;
+}
+
+.breadcrumb {
+    color: #fff;
+    font-size: 14px;
+    margin-bottom: 10px;
+}
+
+.breadcrumb a {
+    color: rgba(255, 255, 255, 0.5);
+    font-size: 18px;
+    text-decoration: none;
+}
+
+.breadcrumb a:hover {
+    color: #f00;
+    text-decoration: none;
+}
+
+.breadcrumb i{
+    color: #f00;
+}
+.hero h1 {
+    font-size: 48px;
+    color: #fff;
+    font-weight: bold;
+}
+.contact-section {
+    text-align: center;
+}
+
+.contact-section h5 {
+    font-size: 12px;
+    letter-spacing: 1px;
+    color: #d84a50;
+    padding-top: 100px;
+}
+
+.contact-section h1 {
+    font-size: 36px;
+    color: #333;
+    margin-bottom: 20px;
+}
+
+.contact-section p {
+    font-size: 14px;
+    color: #a0a0b4;
+    line-height: 1.6;
+}
+.containerr {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    margin: 50px;
+}
+.form-containerr {
+    margin: 50px auto;
+    width: 50%;
+    padding: 20px;
+    box-shadow: 0px 0px 10px rgba(0, 0, 0, 0.1);
+    border-radius: 5px;
+}
+.btn-custom {
+    border: 1px solid #17a2b8;
+    color: #17a2b8;
+}
+.btn-custom:hover {
+    background-color: #17a2b8;
+    color: white;
+}
+.contact-info {
+    width: 30%;
+}
+.contact-info h2 {
+    margin-top: 0;
+    font-size: 14px;
+}
+.contact-info p {
+    color: #f00;
+    margin: 5px 0;
+}
+.contact-info p span {
+    font-weight: bold;
+}
+.custom-icon {
+    font-size: 30px; 
+    color: #d1002c;
+    margin-right: 10px; 
+}
+.error-container {
+    text-align: center;
+    padding-top: 150px;
+    border-radius: 8px;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+    width: 60%;
+    height: 500px;
+    background-color: #e5e7ea;
+}
+
+.error-icon {
+    font-size: 40px;
+    color: #666;
+    background-color: #ddd;
+    width: 60px;
+    height: 60px;
+    line-height: 60px;
+    border-radius: 50%;
+    margin: 0 auto 20px;
+}
+
+.error-container h2 {
+    font-size: 24px;
+    color: #333;
+    margin-bottom: 10px;
+}
+
+.error-container p {
+    font-size: 14px;
+    color: #666;
+    line-height: 1.6;
+}
+
+footer {
+    background-color: #000;
+    color: #fff;
+    padding: 40px 0;
+}
+
+.footer-container {
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.footer-section {
+    flex: 1;
+    margin: 20px;
+    min-width: 200px;
+}
+
+.footer-section h4 {
+    margin-bottom: 20px;
+    font-size: 18px;
+    color: #fff;
+}
+
+.footer-section p,
+.footer-section ul,
+.footer-section address {
+    color: rgba(255, 255, 255, 0.5);
+    font-size: 14px;
+    line-height: 1.5;
+}
+
+.footer-section ul {
+    list-style: none;
+    padding: 0;
+}
+
+.footer-section ul li {
+    margin-bottom: 10px;
+}
+
+.footer-section ul li a {
+    color: rgba(255, 255, 255, 0.5);
+    text-decoration: none;
+}
+
+.footer-section ul li a:hover {
+    text-decoration: none;
+}
+
+.social-icons a {
+    margin-right: 10px;
+}
+
+.social-icons img {
+    width: 24px;
+    height: 24px;
+}
+
+.footer-bottom {
+    color: rgba(255, 255, 255, 0.5);
+    text-align: center;
+    margin-top: 20px;
+    font-size: 14px;
+    border-top: 1px solid #555;
+    padding-top: 10px;
+}
+@media (max-width: 1200px) {
+    .navbar {
+        padding: 0 10px;
+    }
+
+    .hero {
+        height: 400px;
+        padding-left: 100px;
+    }
+
+    .hero h1 {
+        font-size: 40px;
+    }
+
+    .footer-container {
+        max-width: 1000px;
+    }
+}
+
+@media (max-width: 768px) {
+    .navbar {
+        flex-direction: column;
+    }
+    .menu-icon {
+        display: block;
+    }
+    .nav-menu {
+        display: none;
+        flex-direction: column;
+        background-color: #333;
+    }
+
+    .nav-menu.active {
+        display: flex;
+    }
+
+    .nav-menu li {
+        text-align: center;
+        padding: 10px 0;
+    }
+
+    .hero {
+        height: 300px;
+        padding-left: 20px;
+    }
+
+    .hero h1 {
+        font-size: 36px;
+    }
+
+    .contact-section h1 {
+        font-size: 24px;
+    }
+
+    .containerr {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .form-containerr {
+        width: 80%;
+    }
+
+    .contact-info {
+        width: 80%;
+        margin-top: 30px;
+    }
+    .footer-container {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .footer-section {
+        margin: 10px 0;
+    }
+}
+
+@media (max-width: 480px) {
+    html , body {
+        overflow-x: hidden;
+    }
+    .navbar {
+        padding: 0 10px;
+    }
+
+    .hero h1 {
+        font-size: 28px;
+    }
+
+
+    .breadcrumb {
+        font-size: 12px;
+    }
+
+    .breadcrumb a {
+        font-size: 14px;
+    }
+
+    .containerr {
+        margin: 20px;
+    }
+
+    .form-containerr {
+        width: 100%;
+    }
+
+    .contact-info {
+        width: 100%;
+    }
+
+    .contact-section h1 {
+        font-size: 20px;
+    }
+
+    .footer-container {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .footer-section {
+        width: 100%;
+        text-align: center;
+    }
+
+    .footer-bottom {
+        font-size: 12px;
+    }
+    .footer-section {
+        min-width: 100%;
+        text-align: center;
+    }
+
+    .social-icons a {
+        margin: 0 5px;
+    }
+}
